@@ -1,0 +1,22 @@
+.card{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid black;
+    border-radius: 5px;
+    width:350px;
+    height:450px;
+    gap:20px;
+    background-color: gray;
+}
+h6{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.card img{
+    border: 2px solid black;
+    align-self: center;
+    width: 150px;
+    height: 200px;
+    object-fit: cover;
+}
